@@ -4,6 +4,8 @@ import { join, relative, resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..");
 const canonicalOrigin = "https://hutchgroupllc.com";
 const errors = [];
+// Search Console ownership file: Google's fixed one-line format, not a page. Must stay deployed.
+const verificationFile = join(root, "google4eac075dc34d8b5e.html");
 
 async function walk(directory) {
   const files = [];
@@ -27,7 +29,7 @@ function canonicalRoute(file) {
   return `/${name.replace(/index\.html$/, "")}`;
 }
 
-const htmlFiles = await walk(root);
+const htmlFiles = (await walk(root)).filter(file => file !== verificationFile);
 const indexableRoutes = new Set();
 const titles = new Map();
 const descriptions = new Map();
