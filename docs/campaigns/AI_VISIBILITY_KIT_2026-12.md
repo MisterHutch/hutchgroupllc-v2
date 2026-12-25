@@ -22,10 +22,12 @@ Checked in Business Profile Manager on December 24, 2026: the listing is verifie
 - [x] Confirm you manage the listing, and that it is verified
 - [x] Hide the address
 - [x] Keep the name "HutchGroup". Google asks for the name customers know, generally without a legal suffix
-- [ ] Replace the service areas with: Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI
+- [x] Submitted December 24, 2026: replace the service areas with Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI
 - [x] Website and phone are set
 - [ ] Check the hours, currently open 24 hours Monday to Friday, and the category, currently Computer consultant
-- [ ] Add the description and services below, a logo, and real photos
+- [x] Submitted December 24, 2026: the description below, plus LinkedIn and X profiles
+- [ ] Confirm Google approved the submitted edits
+- [ ] Add the services below, a logo, and real photos
 
 Description:
 
@@ -44,7 +46,6 @@ The owner reported the Search Console property as verified on October 12, 2026. 
 
 ## 3. Directories (HG-AEO-403)
 
-- [ ] Clutch: create a company profile
 - [ ] Join one local chamber and complete its member directory entry. Check the cost first
 - [ ] LinkedIn: create a company page. The site currently links to a personal profile
 

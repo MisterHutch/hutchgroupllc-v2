@@ -67,7 +67,7 @@ Copy and checklists: [AI visibility kit](docs/campaigns/AI_VISIBILITY_KIT_2026-1
 
 | ID | Scope | Acceptance | Status |
 |---|---|---|---|
-| HG-AEO-401 | Google Business Profile | Owner access confirmed; name, location, service areas, description, and services correct on the public listing | In progress; verified with address hidden; service areas need correcting |
+| HG-AEO-401 | Google Business Profile | Owner access confirmed; name, location, service areas, description, and services correct on the public listing | In progress; verified with address hidden; service areas, description, and social profiles submitted for Google review; hours, services, and photos remain |
 | HG-AEO-402 | Search Console and Bing | Sitemap submitted in both; new AI implementation page submitted for indexing; baseline exported | After the page is live; Search Console reported verified by owner in October |
-| HG-AEO-403 | Directories | Clutch, one local chamber, and a LinkedIn company page live with matching details | Copy drafted; not submitted |
+| HG-AEO-403 | Directories | One local chamber listing and a LinkedIn company page live with matching details | Copy drafted; not submitted |
 | HG-AEO-404 | Reviews and customer story | Genuine reviews on Google; one story published with written permission | Request copy drafted; needs real customers |
