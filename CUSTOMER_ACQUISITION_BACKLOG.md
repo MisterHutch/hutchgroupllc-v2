@@ -60,3 +60,14 @@ Two offers align to **Start with the problem. Not the technology.** Do not imply
 | HG-REV-305 | Proof and distribution | Revise copy from observed objections; publish customer evidence only with measured outcomes and permission; preserve ad budget approval gate | Draft/review only |
 
 These tasks supersede the stale “next priority order” above where that order refers to already released resources or calculator. The original dated release notes remain as an audit trail.
+
+## December 24, 2026 — AI visibility backlog
+
+Copy and checklists: [AI visibility kit](docs/campaigns/AI_VISIBILITY_KIT_2026-12.md).
+
+| ID | Scope | Acceptance | Status |
+|---|---|---|---|
+| HG-AEO-401 | Google Business Profile | Owner access confirmed; name, location, service areas, description, and services correct on the public listing | Next; public listing shows a different name and a southern Illinois map position |
+| HG-AEO-402 | Search Console and Bing | Sitemap submitted in both; new AI implementation page submitted for indexing; baseline exported | After the page is live; Search Console reported verified by owner in October |
+| HG-AEO-403 | Directories | Clutch, one local chamber, and a LinkedIn company page live with matching details | Copy drafted; not submitted |
+| HG-AEO-404 | Reviews and customer story | Genuine reviews on Google; one story published with written permission | Request copy drafted; needs real customers |
