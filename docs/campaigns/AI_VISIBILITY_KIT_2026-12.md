@@ -33,7 +33,7 @@ Description:
 
 > We help small businesses in and around Minneapolis put AI and automation to practical use. That includes faster replies to new leads, estimate follow-up, CRM setup, connected business tools, websites, and local search. You work directly with founder Shannon Hutcheson, who brings 18+ years of business analysis experience. We start with one workflow and the tools you already use, agree the scope and price upfront, and keep you in charge of what AI sends to your customers. The first 15-minute review is free.
 
-Services: AI implementation; lead follow-up automation; CRM setup and integration; website design; local SEO; Revenue Leakage Audit ($595).
+Services: AI implementation (from $3,500); Lead Flow Starter (from $1,500); Revenue Leakage Audit ($595); lead follow-up automation (from $1,500); CRM setup and integration (from $2,000); website design (from $2,000); one-time local SEO setup (from $500); 15-minute review (free). Keep these prices the same here and on the website.
 
 ## 2. Search Console and Bing (HG-AEO-402)
 
