@@ -8,7 +8,7 @@ Status: draft copy. Nothing here has been published or submitted.
 
 | Field | Value |
 |---|---|
-| Name | Hutch Group LLC (confirmed by owner December 24, 2026). "Hutchgroup" is the brand name on the site. |
+| Name | Hutchgroup. Use the legal name, Hutch Group LLC, only where a form asks for it. |
 | Website | https://hutchgroupllc.com/ |
 | Email | hutch@hutchgroupllc.com |
 | Phone | Owner to supply |
@@ -17,12 +17,14 @@ Status: draft copy. Nothing here has been published or submitted.
 
 ## 1. Google Business Profile (HG-AEO-401)
 
-Checked December 24, 2026: the listing linked from the site resolves to "Hutch Group LLC." with map coordinates 37.7317, -89.5029, which is in southern Illinois.
+Checked in Business Profile Manager on December 24, 2026: the listing is verified, named "HutchGroup", and already hides its address. Its service areas mix all of Minnesota with Tampa, Naples, and Bradenton, Florida, which probably explains the map position in southern Illinois. Google says service areas should stay within about two hours of driving from your base: https://support.google.com/business/answer/9157481
 
-- [ ] Confirm you manage the listing, and that it is verified
-- [ ] Set the name to Hutch Group LLC and correct the location. Customers do not visit, so hide the address and use service areas
-- [ ] Service areas: Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI
-- [ ] Set the website, phone, hours, and closest matching category
+- [x] Confirm you manage the listing, and that it is verified
+- [x] Hide the address
+- [x] Keep the name "HutchGroup". Google asks for the name customers know, generally without a legal suffix
+- [ ] Replace the service areas with: Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI
+- [x] Website and phone are set
+- [ ] Check the hours, currently open 24 hours Monday to Friday, and the category, currently Computer consultant
 - [ ] Add the description and services below, a logo, and real photos
 
 Description:
@@ -68,6 +70,6 @@ Ask ChatGPT, Claude, Gemini, and Perplexity these questions in a fresh chat. Rec
 
 1. Who can help my small business implement AI near Minneapolis?
 2. Who does AI lead follow-up for HVAC companies in Minnesota?
-3. What is Hutch Group LLC in Minneapolis?
+3. What is Hutchgroup in Minneapolis?
 
 Baseline, December 24, 2026: one web search for the company and founder names returned no Hutchgroup result.
