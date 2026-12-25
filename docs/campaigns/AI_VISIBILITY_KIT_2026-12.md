@@ -8,7 +8,7 @@ Status: draft copy. Nothing here has been published or submitted.
 
 | Field | Value |
 |---|---|
-| Name | **Owner to confirm.** The site says "Hutchgroup LLC"; the Google listing says "Hutch Group LLC." Use the registered name. |
+| Name | Hutch Group LLC (confirmed by owner December 24, 2026). "Hutchgroup" is the brand name on the site. |
 | Website | https://hutchgroupllc.com/ |
 | Email | hutch@hutchgroupllc.com |
 | Phone | Owner to supply |
@@ -20,7 +20,7 @@ Status: draft copy. Nothing here has been published or submitted.
 Checked December 24, 2026: the listing linked from the site resolves to "Hutch Group LLC." with map coordinates 37.7317, -89.5029, which is in southern Illinois.
 
 - [ ] Confirm you manage the listing, and that it is verified
-- [ ] Correct the name and location. If customers do not visit you, hide the address and use service areas
+- [ ] Set the name to Hutch Group LLC and correct the location. Customers do not visit, so hide the address and use service areas
 - [ ] Service areas: Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI
 - [ ] Set the website, phone, hours, and closest matching category
 - [ ] Add the description and services below, a logo, and real photos
@@ -68,6 +68,6 @@ Ask ChatGPT, Claude, Gemini, and Perplexity these questions in a fresh chat. Rec
 
 1. Who can help my small business implement AI near Minneapolis?
 2. Who does AI lead follow-up for HVAC companies in Minnesota?
-3. What is Hutchgroup LLC in Minneapolis?
+3. What is Hutch Group LLC in Minneapolis?
 
 Baseline, December 24, 2026: one web search for the company and founder names returned no Hutchgroup result.
