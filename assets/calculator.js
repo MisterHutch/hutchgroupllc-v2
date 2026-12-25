@@ -14,9 +14,18 @@ if (typeof document !== 'undefined') {
  const bookings=document.querySelector('#modeled-bookings');
  const amount=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
  const num=new Intl.NumberFormat('en-US',{maximumFractionDigits:1});
+ // The homepage uses sliders, which need their current values shown beside them.
+ const labels=[...document.querySelectorAll('[data-value-for]')];
+ const announcement=document.querySelector('#estimate-announcement');
+ const display=(name,value)=>name==='averageJobValue'?amount.format(value):name.endsWith('Percent')?`${value}%`:num.format(value);
  const update=()=>{
    try{
      const data=Object.fromEntries(new FormData(form).entries());
+     for(const label of labels){
+       const name=label.dataset.valueFor;
+       label.textContent=display(name,data[name]);
+       form.elements[name].setAttribute('aria-valuetext',label.textContent);
+     }
      const result=estimateScenario(data);
      count.textContent=num.format(result.unattended);
      bookings.textContent=num.format(result.modeledBookings);
@@ -26,4 +35,6 @@ if (typeof document !== 'undefined') {
    }
  };
  form.addEventListener('input',update);update();
+ // Announce once per adjustment, not on every step of a drag.
+ if(announcement)form.addEventListener('change',()=>{announcement.textContent=`Modeled opportunity value ${output.textContent} per month`;});
 }
