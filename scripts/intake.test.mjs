@@ -185,3 +185,9 @@ test('new explicit source clears old campaign rather than creating a mixed touch
   const result = visitAttribution('?utm_source=linkedin', '/', { utm_source: 'google', utm_medium: 'organic', utm_content: 'business-profile' });
   assert.deepEqual(result, { utm_source: 'linkedin', entry_path: '/' });
 });
+test('AI implementation landing page entry_path survives navigation to the review form', () => {
+  const landing = visitAttribution('?utm_source=google&utm_medium=organic&utm_campaign=demand-capture-launch', '/ai-implementation-small-business/');
+  const form = visitAttribution('', '/opportunity-review/', landing);
+  assert.equal(form.entry_path, '/ai-implementation-small-business/');
+  assert.equal(form.utm_source, 'google');
+});
