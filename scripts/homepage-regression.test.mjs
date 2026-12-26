@@ -10,11 +10,20 @@ test('one visible H1 and three consolidated service offers', () => {
   assert.ok(!page.includes('class="problem-strip"'));
   assert.ok(!page.includes('class="problem-map"'));
 });
-test('roster is contained inside an optional disclosure', () => {
-  const disclosure = page.match(/<details>[\s\S]*?<\/details>/)?.[0];
-  assert.ok(disclosure?.includes('Hermes team / Grok team'));
-  assert.equal((disclosure.match(/class="agent-row"/g)||[]).length,8);
+test('behind-the-work roster is removed and no interval loop exists', () => {
+  assert.ok(!page.includes('class="behind-preview"'));
+  assert.ok(!page.includes('Behind the work'));
+  assert.ok(!page.includes('Hermes team / Grok team'));
+  assert.ok(!page.includes('class="agent-row"'));
   assert.ok(!page.includes('setInterval'));
+});
+test('responsive portrait and skyline images preserve aspect ratio', () => {
+  const portraitRule = page.match(/\.founder-portrait\{[^}]+\}/)?.[0];
+  assert.ok(portraitRule?.includes('height:auto'));
+  assert.ok(portraitRule?.includes('aspect-ratio:1/1'));
+  const skylineRule = page.match(/\.hero-proof \.mpls-photo\{[^}]+\}/)?.[0];
+  assert.ok(skylineRule?.includes('height:auto'));
+  assert.ok(skylineRule?.includes('aspect-ratio:16/9'));
 });
 test('Ops replaces Prep with an accurate public demo capture', () => {
   const hero = page.match(/<section class="hero">[\s\S]*?<\/section>/)[0];

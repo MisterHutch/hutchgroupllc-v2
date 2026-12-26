@@ -37,14 +37,12 @@ check('mobile hero CTA can be clicked', () => {
   run('click','.hero .btn');run('wait','#priority');
   return evaluate('if(!location.pathname.includes("opportunity-review"))throw Error("CTA failed");"homepage CTA navigates"');
 });
-check('keyboard navigation and optional roster', () => {
+check('keyboard navigation and no behind-the-work roster', () => {
   run('open',base+'/');run('focus','.menu');run('press','Enter');
   evaluate('if(document.querySelector(".menu").getAttribute("aria-expanded")!=="true")throw Error("menu closed")');
   run('press','Escape');
   evaluate('if(document.querySelector(".menu").getAttribute("aria-expanded")!=="false")throw Error("menu open")');
-  run('scrollintoview','summary');run('focus','summary');run('press','Enter');
-  const result=evaluate('if(!document.querySelector("details").open||document.querySelectorAll("details .agent-row").length!==8)throw Error("roster not expanded");"keyboard menu and disclosure work"');
-  screenshot('behind-work-mobile');return result;
+  return evaluate('if(document.querySelector(".behind-preview")||document.querySelectorAll(".agent-row").length!==0)throw Error("behind-the-work roster still present");"keyboard menu works and behind-the-work section removed"');
 });
 check('service routes and Ops demo destinations', () => {
   run('open',base+'/');
