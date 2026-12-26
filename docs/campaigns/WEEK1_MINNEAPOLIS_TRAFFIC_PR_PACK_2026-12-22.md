@@ -1,16 +1,16 @@
 # Week 1 Minneapolis Traffic & PR Launch Pack
 
-**Created:** December 22, 2026  
-**Agent:** `hutchgroup-marketing-pr`  
-**Status:** Draft & Prep Only — ready for Shannon’s review and approval. Nothing has been pitched, posted, or sent.  
-**Aligned To:** Upgraded homepage (`index.html`), live offer ladder (Free 15-min Workflow Review → $595 Revenue Leakage Audit → Lead Flow Starter ~$1,500), Ops HVAC sample demo, and Revenue Leak Calculator.  
+**Created:** December 22, 2026
+**Agent:** `hutchgroup-marketing-pr`
+**Status:** Draft & Prep Only — ready for Shannon’s review and approval. Nothing has been pitched, posted, or sent.
+**Aligned To:** Upgraded homepage (`index.html`, including Lead Simulator & inline calculator), `/ai-implementation-small-business/`, live offer ladder (Free 15-min review → Local SEO from $500 → $595 Revenue Leakage Audit → Lead Flow Starter from $1,500 → Web/CRM from $2,000 → AI implementation from $3,500), Ops HVAC sample demo, and Revenue Leak Calculator.
 **Attribution Check:** Every URL verified programmatically against `assets/journey.js` (`visitAttribution` + `sanitizeRequestedService`).
 
 ---
 
 ## 1. Local Minneapolis PR / Media / Chamber Pitch
 
-**Targets:** *Twin Cities Business*, *Minneapolis/St. Paul Business Journal (MSPBJ)*, Twin Cities SMB podcasts, and programming chairs at Minneapolis Regional, St. Paul Area, Edina, or West Metro chambers.  
+**Targets:** *Twin Cities Business*, *Minneapolis/St. Paul Business Journal (MSPBJ)*, Twin Cities SMB podcasts, and programming chairs at Minneapolis Regional, St. Paul Area, Edina, or West Metro chambers.
 **Subject Line:** Story / expert angle: Why Twin Cities service businesses don’t have a lead problem—they have a 60-minute follow-up leak
 
 **Email Body (Copy-Paste Ready):**
@@ -23,7 +23,7 @@ Voicemails sit until 7 p.m. Estimates go out and never get a second touch. Owner
 
 Meanwhile, most small-business owners are exhausted by AI hype and software pitches telling them to rip out their tools and start over.
 
-I’m Shannon Hutcheson, founder of Hutchgroup LLC in Minneapolis. After 18+ years in business analysis, I work directly with Twin Cities small businesses on a much simpler fix: connecting the tools they already own so inquiries get answered fast, assigned to one owner, and followed up on without phone tag.
+I’m Shannon Hutcheson, founder of Hutchgroup (Hutch Group LLC) in Minneapolis. After 18+ years in business analysis, I work directly with small businesses within about 100 miles of Minneapolis on a much simpler fix: connecting the tools they already own so inquiries get answered fast, assigned to one owner, and followed up on without phone tag.
 
 If you’re covering Twin Cities small-business operations, local trades, or practical (non-hype) automation this quarter—or lining up practical chamber workshops/podcast guests—I’d be glad to offer plain-spoken commentary or walk through:
 
@@ -37,10 +37,10 @@ For context, I built two interactive, **sample-data** walkthroughs showing the m
 
 Happy to send a few short commentary points or hop on a quick 10-minute call if this fits what you’re working on for Twin Cities readers/members.
 
-Best,  
-**Shannon Hutcheson**  
-Founder, Hutchgroup LLC | Minneapolis, MN  
-hutch@hutchgroupllc.com | https://hutchgroupllc.com/lead-flow-starter/?utm_source=local-partner&utm_medium=referral&utm_campaign=twin-cities-lead-flow&utm_content=partner-introduction
+Best,
+**Shannon Hutcheson**
+Founder, Hutchgroup (Hutch Group LLC) | Minneapolis, MN
+hutch@hutchgroupllc.com | https://hutchgroupllc.com/ai-implementation-small-business/?utm_source=local-partner&utm_medium=referral&utm_campaign=demand-capture-launch&utm_content=partner-introduction
 
 ---
 
@@ -76,7 +76,7 @@ Where do leads or quotes slip through the cracks most often in your week?
 
 ## 3. Google Business Profile Weekly Update
 
-**Goal:** Short seasonal Minneapolis/Twin Cities hook driving local searchers to the upgraded homepage (`/`) and offer ladder.  
+**Goal:** Short seasonal Minneapolis/Twin Cities hook driving local searchers to the upgraded homepage (`/`) and offer ladder.
 **GBP Button:** `Learn more` → `https://hutchgroupllc.com/?utm_source=google&utm_medium=organic&utm_campaign=twin-cities-follow-up&utm_content=business-profile`
 
 **Update Copy (Copy-Paste Ready):**
@@ -85,14 +85,17 @@ When a Minnesota cold snap hits and your Twin Cities crew is flat out in the fie
 
 Hutchgroup (Minneapolis, MN) helps local contractors, HVAC/plumbing teams, and small service businesses reply to inquiries faster, turn estimates into booked jobs without phone tag, and cut Sunday-night admin—using the tools you already own.
 
-Start small with zero lock-in:
+Start small with clear upfront pricing and zero lock-in:
 • Free 15-Minute Workflow Review — leave with 2–3 fixes you can use this week
+• One-Time Local SEO Setup — from $500
 • $595 Revenue Leakage Audit — fixed-scope plan for one leaky workflow
-• Lead Flow Starter (starting around $1,500, scoped after discovery)
+• Lead Flow Starter / Lead Follow-Up Automation — from $1,500
+• Website Design & CRM Setup — from $2,000
+• AI Implementation — from $3,500
 
-You can also click through our live **Ops HVAC demo** (built with sample data) to see what connected follow-up looks like before we ever talk.
+You can also try our scripted **Lead Simulator** on the homepage or click through our live **Ops HVAC demo** (both built with sample data) before we ever talk.
 
-Serving Minneapolis, St. Paul, Edina, Bloomington, Minnetonka, St. Louis Park, Maple Grove, and Woodbury.
+Serving Minneapolis, St. Paul, Bloomington, St. Cloud, Mankato, Rochester, Eau Claire WI, and surrounding communities (~100 miles around Minneapolis).
 
 See how it works: https://hutchgroupllc.com/?utm_source=google&utm_medium=organic&utm_campaign=twin-cities-follow-up&utm_content=business-profile
 
@@ -100,21 +103,21 @@ See how it works: https://hutchgroupllc.com/?utm_source=google&utm_medium=organi
 
 ## 4. Twin Cities Partner Referral Email
 
-**Targets:** Local bookkeepers, CPAs, MSPs/IT providers, and web designers serving Twin Cities contractors and small service businesses.  
+**Targets:** Local bookkeepers, CPAs, MSPs/IT providers, and web designers serving Twin Cities contractors and small service businesses.
 **Subject Line:** Quick Minneapolis intro — practical follow-up fixes for your contractor clients (no turf overlap)
 
 **Email Body (Copy-Paste Ready):**
 
 Hi [Name],
 
-I’m Shannon Hutcheson—I run Hutchgroup LLC here in Minneapolis. I’m reaching out because we likely serve the same Twin Cities small-business owners (HVAC, roofing, plumbing, local contractors, and small service teams) from totally different angles.
+I’m Shannon Hutcheson—I run Hutchgroup (Hutch Group LLC) here in Minneapolis. I’m reaching out because we likely serve the same small-business owners around Minneapolis and St. Paul (HVAC, roofing, plumbing, local contractors, and small service teams) from totally different angles.
 
 You handle their [books / IT & security / website]. I handle the messy middle right after a customer reaches out—connecting their existing web forms, inbox, calendar, and CRM so leads get answered fast, estimates actually get followed up on, and owners stop spending Sunday nights retyping data.
 
 I’m not an agency trying to bundle your services or sell a 12-month retainer. Everything starts small and stays plain-spoken:
 - **Free 15-Minute Workflow Review:** A quick look at where leads or admin are stalling—zero hard pitch.
 - **$595 Revenue Leakage Audit:** Fixed-scope review of one leaky workflow with a plain-English fix plan.
-- **Lead Flow Starter (starting around $1,500, scoped after discovery):** Connect one inquiry source to a shared record with an owner and follow-up reminders.
+- **Lead Flow Starter (from $1,500, scoped after discovery):** Connect one inquiry source to a shared record with an owner and follow-up reminders. (Website design and CRM setup start from $2,000; AI implementation from $3,500.)
 
 If you ever have a client complaining that leads are slipping through the cracks—or that their tools don’t talk to each other—I’d love to be a trusted local name you can hand them (and happy to keep you top of mind when my Twin Cities contacts need a solid [bookkeeper / MSP / web designer]).
 
@@ -125,7 +128,7 @@ https://hutchgroupllc.com/lead-flow-starter/?utm_source=local-partner&utm_medium
 
 Open to a quick 15-minute coffee in Minneapolis or a Zoom intro sometime next week?
 
-Best,  
-**Shannon Hutcheson**  
-Founder, Hutchgroup LLC | Minneapolis, MN  
+Best,
+**Shannon Hutcheson**
+Founder, Hutchgroup (Hutch Group LLC) | Minneapolis, MN
 hutch@hutchgroupllc.com
